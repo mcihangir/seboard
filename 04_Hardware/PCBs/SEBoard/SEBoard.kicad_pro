@@ -1156,7 +1156,7 @@
         "uuid": "38605b01-fdd9-41de-8a8b-501279ee3e8a"
       }
     ],
-    "used_designators": "C110,#PWR189,#PWR197-200,J8",
+    "used_designators": "C110,#PWR189,#PWR197-200,J8,TP49",
     "variants": []
   },
   "sheets": [

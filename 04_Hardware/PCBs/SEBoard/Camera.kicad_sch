@@ -12821,12 +12821,6 @@
 		(uuid "07b67aa4-01ef-4a9e-9944-0a27f7f166d3")
 	)
 	(junction
-		(at 184.15 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "126a71a9-203f-459b-b551-3134a4fac031")
-	)
-	(junction
 		(at 265.43 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12863,6 +12857,12 @@
 		(uuid "36565a5e-d404-4f43-baec-d22c814b7748")
 	)
 	(junction
+		(at 184.15 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b20d367-3500-45b8-80dc-c24d9fa0e5ab")
+	)
+	(junction
 		(at 227.33 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12879,6 +12879,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dce4438-80c6-4b3c-b0fa-c5c09d7751a3")
+	)
+	(junction
+		(at 184.15 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "658d09cd-4047-4edd-8102-9de856049264")
 	)
 	(junction
 		(at 228.6 48.26)
@@ -12911,18 +12917,6 @@
 		(uuid "81569b79-bc7a-4f80-9922-2bef1c969227")
 	)
 	(junction
-		(at 184.15 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "816975f9-c090-4d41-9a15-40059c679d21")
-	)
-	(junction
-		(at 184.15 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c03fa81-34f1-40a0-8fe6-06e9f62b18dd")
-	)
-	(junction
 		(at 246.38 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12947,16 +12941,22 @@
 		(uuid "a515eb0f-4f98-42c9-baf8-4a8f58d0e56e")
 	)
 	(junction
-		(at 184.15 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad2754f7-29cf-41fe-9062-4ded6462c0ab")
-	)
-	(junction
 		(at 227.33 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b48fdcdb-4257-4189-9c8b-70a78f8f1f7f")
+	)
+	(junction
+		(at 184.15 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e54af5d4-e991-497c-93cb-e853d442c434")
+	)
+	(junction
+		(at 184.15 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7d53310-37e6-4f9c-af18-b6a6570d2806")
 	)
 	(junction
 		(at 285.75 86.36)
@@ -12991,10 +12991,6 @@
 	(no_connect
 		(at 87.63 152.4)
 		(uuid "387b0e58-9901-46f5-8a6c-cf33a6d30523")
-	)
-	(no_connect
-		(at 227.33 101.6)
-		(uuid "40ed0004-91c4-4142-afc6-d576bd5a0583")
 	)
 	(no_connect
 		(at 87.63 139.7)
@@ -13088,26 +13084,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 72.39) (xy 175.26 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bd61789-1301-4624-98c1-951e691051a8")
-	)
-	(wire
-		(pts
-			(xy 184.15 55.88) (xy 184.15 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cd468b5-a868-4e7e-a305-2954a2c9abc3")
-	)
-	(wire
-		(pts
 			(xy 87.63 102.87) (xy 198.12 102.87)
 		)
 		(stroke
@@ -13115,6 +13091,16 @@
 			(type default)
 		)
 		(uuid "1dbdeb2e-2acd-40ed-b9c8-6a070c84080c")
+	)
+	(wire
+		(pts
+			(xy 87.63 48.26) (xy 175.26 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "202541f2-3d0e-440b-b54a-3453206dc319")
 	)
 	(wire
 		(pts
@@ -13138,6 +13124,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 55.88) (xy 184.15 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a4ac965-6c20-4390-bc2a-18423eb43836")
+	)
+	(wire
+		(pts
 			(xy 257.81 67.31) (xy 265.43 67.31)
 		)
 		(stroke
@@ -13158,6 +13154,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 68.58) (xy 198.12 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d056cec-0daa-4850-bfa0-5750e80765d8")
+	)
+	(wire
+		(pts
 			(xy 191.77 114.3) (xy 198.12 114.3)
 		)
 		(stroke
@@ -13168,16 +13174,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 66.04) (xy 184.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e562d8a-5b87-4a15-b752-4d3d9ea8465d")
-	)
-	(wire
-		(pts
 			(xy 242.57 60.96) (xy 250.19 60.96)
 		)
 		(stroke
@@ -13185,6 +13181,16 @@
 			(type default)
 		)
 		(uuid "3058068a-4c4d-4d4f-8bb9-351589629ad8")
+	)
+	(wire
+		(pts
+			(xy 184.15 64.77) (xy 184.15 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a21a30-80c5-4164-8d74-b5ec66574796")
 	)
 	(wire
 		(pts
@@ -13208,16 +13214,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 58.42) (xy 175.26 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35476e9d-1358-425d-b57c-6e8a8e2b4fa4")
-	)
-	(wire
-		(pts
 			(xy 87.63 82.55) (xy 175.26 82.55)
 		)
 		(stroke
@@ -13238,43 +13234,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 85.09) (xy 184.15 86.36)
+			(xy 184.15 44.45) (xy 184.15 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a5efaaf-bf57-4f0b-bf7a-37f82b40ca6b")
+		(uuid "3d98145b-a49d-4db7-8999-99919233d5a7")
 	)
 	(wire
 		(pts
-			(xy 87.63 52.07) (xy 175.26 52.07)
+			(xy 193.04 48.26) (xy 198.12 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3f726c73-55bb-4721-b1c8-21965f0df4db")
-	)
-	(wire
-		(pts
-			(xy 175.26 55.88) (xy 184.15 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40dd295d-9745-4d85-aecf-9f2b768ca180")
-	)
-	(wire
-		(pts
-			(xy 193.04 58.42) (xy 198.12 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4369ec5b-9c18-44ab-bace-a5db24792a7c")
+		(uuid "4036180f-154c-4c57-8c84-ec38e742e36e")
 	)
 	(wire
 		(pts
@@ -13288,16 +13264,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 92.71) (xy 198.12 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47587276-f267-4159-a141-dfc7d57f329d")
-	)
-	(wire
-		(pts
 			(xy 191.77 106.68) (xy 198.12 106.68)
 		)
 		(stroke
@@ -13305,6 +13271,36 @@
 			(type default)
 		)
 		(uuid "47fc5ab7-0e0c-45f5-b1de-b6a976a62e42")
+	)
+	(wire
+		(pts
+			(xy 87.63 88.9) (xy 175.26 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "497a6cc5-1e32-4ab7-a410-93e7b1565109")
+	)
+	(wire
+		(pts
+			(xy 193.04 72.39) (xy 198.12 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a3e792-e314-4691-b2d6-c256bc8ad390")
+	)
+	(wire
+		(pts
+			(xy 193.04 92.71) (xy 198.12 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55c5f01f-ce04-434b-8474-821350df908f")
 	)
 	(wire
 		(pts
@@ -13318,13 +13314,23 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 72.39) (xy 198.12 72.39)
+			(xy 184.15 54.61) (xy 184.15 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5cf67777-91f9-425b-9420-86e6a5f42512")
+		(uuid "5a0a25e7-ef41-4cd0-a5ab-278173f68974")
+	)
+	(wire
+		(pts
+			(xy 184.15 74.93) (xy 184.15 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd14568-c85d-465a-93f9-e78a8f2144e1")
 	)
 	(wire
 		(pts
@@ -13348,16 +13354,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 48.26) (xy 175.26 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ed901cb-ea12-4a2c-a219-1522749b2cfd")
-	)
-	(wire
-		(pts
 			(xy 285.75 82.55) (xy 285.75 86.36)
 		)
 		(stroke
@@ -13365,6 +13361,16 @@
 			(type default)
 		)
 		(uuid "5ffeae73-9294-4e8c-9f04-8e788275d887")
+	)
+	(wire
+		(pts
+			(xy 173.99 66.04) (xy 184.15 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63fe6e85-38aa-4dc4-b8be-87fd1b610189")
 	)
 	(wire
 		(pts
@@ -13378,6 +13384,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 58.42) (xy 175.26 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "678ca7fc-9550-4e72-b5e8-462037f1ad9f")
+	)
+	(wire
+		(pts
 			(xy 250.19 54.61) (xy 267.97 54.61)
 		)
 		(stroke
@@ -13385,6 +13401,16 @@
 			(type default)
 		)
 		(uuid "6e569d72-0b62-4465-b302-e6adedb7a92b")
+	)
+	(wire
+		(pts
+			(xy 87.63 72.39) (xy 175.26 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7021d179-6a86-4d6e-acc1-d550fdaac780")
 	)
 	(wire
 		(pts
@@ -13428,23 +13454,13 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 52.07) (xy 198.12 52.07)
+			(xy 87.63 52.07) (xy 175.26 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "80092d9c-e75f-450f-80f2-2f8f82091ed9")
-	)
-	(wire
-		(pts
-			(xy 87.63 68.58) (xy 175.26 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84833611-a399-4d9b-8125-e720bd3c0657")
+		(uuid "8a3164d9-4ce8-4e71-8015-85a72a337cde")
 	)
 	(wire
 		(pts
@@ -13455,16 +13471,6 @@
 			(type default)
 		)
 		(uuid "8d0a78da-390d-462f-b5c0-cea16d0de373")
-	)
-	(wire
-		(pts
-			(xy 87.63 62.23) (xy 175.26 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d9c34e0-1c36-42ba-858a-a1d05e974914")
 	)
 	(wire
 		(pts
@@ -13488,6 +13494,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 88.9) (xy 198.12 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98e6e15b-18a5-44cf-a617-c2cfa495a16d")
+	)
+	(wire
+		(pts
 			(xy 173.99 96.52) (xy 184.15 96.52)
 		)
 		(stroke
@@ -13495,6 +13511,16 @@
 			(type default)
 		)
 		(uuid "9a8dc0d3-6194-4b07-acfb-605f794467a8")
+	)
+	(wire
+		(pts
+			(xy 87.63 62.23) (xy 175.26 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c1b0868-612c-477c-8c7b-4c3ee10831cd")
 	)
 	(wire
 		(pts
@@ -13518,6 +13544,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 52.07) (xy 198.12 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e2ec933-92c8-4a49-b406-de0898dc5f35")
+	)
+	(wire
+		(pts
 			(xy 257.81 46.99) (xy 257.81 67.31)
 		)
 		(stroke
@@ -13525,16 +13561,6 @@
 			(type default)
 		)
 		(uuid "9ea03e9a-9649-48d0-abc7-b76bbbf3faf4")
-	)
-	(wire
-		(pts
-			(xy 193.04 48.26) (xy 198.12 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2773929-f7fe-4c47-82cd-7e094bfd937d")
 	)
 	(wire
 		(pts
@@ -13568,16 +13594,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 68.58) (xy 198.12 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6f4a8b8-0cb1-45ff-a21c-1719de04c630")
-	)
-	(wire
-		(pts
 			(xy 227.33 67.31) (xy 257.81 67.31)
 		)
 		(stroke
@@ -13585,16 +13601,6 @@
 			(type default)
 		)
 		(uuid "a8230e85-0ef6-4705-b6ca-5b165193dc1f")
-	)
-	(wire
-		(pts
-			(xy 193.04 62.23) (xy 198.12 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa70e14d-3306-4568-925b-c524c9fdd92f")
 	)
 	(wire
 		(pts
@@ -13638,13 +13644,13 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 88.9) (xy 198.12 88.9)
+			(xy 184.15 86.36) (xy 184.15 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b478168a-d43c-40d1-be2a-33d8d411ef51")
+		(uuid "b247df61-0066-4f90-a9e2-724c371f9781")
 	)
 	(wire
 		(pts
@@ -13655,16 +13661,6 @@
 			(type default)
 		)
 		(uuid "b63b7ac2-6d67-4fa5-9559-d53c9877d538")
-	)
-	(wire
-		(pts
-			(xy 184.15 96.52) (xy 184.15 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6e043f8-2ae6-4759-b051-647f1d9e1159")
 	)
 	(wire
 		(pts
@@ -13688,23 +13684,13 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 45.72) (xy 184.15 44.45)
+			(xy 193.04 62.23) (xy 198.12 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c16782a5-8256-4ce6-8a5b-70faf9359234")
-	)
-	(wire
-		(pts
-			(xy 184.15 64.77) (xy 184.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2157f86-a84e-48a9-8efc-f729745cbcba")
+		(uuid "c3804478-25e7-4905-889b-65a4bf96e35d")
 	)
 	(wire
 		(pts
@@ -13728,6 +13714,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 95.25) (xy 184.15 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca4a7c7d-cf09-47f2-889e-48aee220381c")
+	)
+	(wire
+		(pts
 			(xy 227.33 88.9) (xy 227.33 91.44)
 		)
 		(stroke
@@ -13748,6 +13744,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 68.58) (xy 175.26 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea981de-a48e-4799-bd72-cbdc0d974099")
+	)
+	(wire
+		(pts
 			(xy 257.81 90.17) (xy 273.05 90.17)
 		)
 		(stroke
@@ -13755,26 +13761,6 @@
 			(type default)
 		)
 		(uuid "d0787b10-ed9d-4465-a060-acb38d02f0f6")
-	)
-	(wire
-		(pts
-			(xy 87.63 92.71) (xy 175.26 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4008ea4-923a-4bce-ae71-d8c6fedd1bf5")
-	)
-	(wire
-		(pts
-			(xy 184.15 74.93) (xy 184.15 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4557253-2709-470a-8d25-fe6072dc24bf")
 	)
 	(wire
 		(pts
@@ -13808,16 +13794,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 88.9) (xy 175.26 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dadbbe9d-acba-4a8e-a5d0-99a19494fbf9")
-	)
-	(wire
-		(pts
 			(xy 285.75 90.17) (xy 285.75 86.36)
 		)
 		(stroke
@@ -13825,16 +13801,6 @@
 			(type default)
 		)
 		(uuid "daea7eeb-98f7-477a-a514-a6fe7c8e5336")
-	)
-	(wire
-		(pts
-			(xy 173.99 86.36) (xy 184.15 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbb2aae0-015e-4be9-90b7-316b577086cb")
 	)
 	(wire
 		(pts
@@ -13918,6 +13884,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 58.42) (xy 198.12 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f111ef-4b5f-4e04-b093-2970ff067f2f")
+	)
+	(wire
+		(pts
 			(xy 173.99 76.2) (xy 184.15 76.2)
 		)
 		(stroke
@@ -13928,6 +13904,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 86.36) (xy 184.15 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f79630fc-55ed-4a32-bc38-53b935dd7d90")
+	)
+	(wire
+		(pts
 			(xy 250.19 60.96) (xy 250.19 74.93)
 		)
 		(stroke
@@ -13935,6 +13921,16 @@
 			(type default)
 		)
 		(uuid "fabac0bf-d2d5-4253-8f25-a1ecc53f3419")
+	)
+	(wire
+		(pts
+			(xy 87.63 92.71) (xy 175.26 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe5daa89-785e-4fc7-b977-6ae53d4205d4")
 	)
 	(wire
 		(pts
@@ -15037,8 +15033,7 @@
 	)
 	(symbol
 		(lib_id "000MCLib:LCFE121002A900TG")
-		(at 184.15 50.8 0)
-		(mirror x)
+		(at 184.15 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15048,7 +15043,7 @@
 		(dnp no)
 		(uuid "2a12ba50-e4ae-4fa6-9dab-5eefbbe116e4")
 		(property "Reference" "FL1"
-			(at 186.182 45.212 0)
+			(at 186.182 55.118 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15059,7 +15054,7 @@
 			)
 		)
 		(property "Value" "LCFE121002A900TG"
-			(at 174.498 54.102 0)
+			(at 174.498 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15070,7 +15065,7 @@
 			)
 		)
 		(property "Footprint" "000MCLib:LCFE121002A900TG"
-			(at 210.82 -26.34 0)
+			(at 210.82 126.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15082,7 +15077,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/emc_components/littelfuse_emi_filter_lcfe_datasheet.pdf.pdf"
-			(at 210.82 -126.34 0)
+			(at 210.82 226.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15094,7 +15089,7 @@
 			)
 		)
 		(property "Description" "Common Mode Chokes / Filters 90ohms 25% 100A 2 Lines 1210"
-			(at 184.15 49.53 0)
+			(at 184.15 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15105,7 +15100,7 @@
 			)
 		)
 		(property "Manufacturer" "LITTELFUSE"
-			(at 210.82 -626.34 0)
+			(at 210.82 726.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15117,7 +15112,7 @@
 			)
 		)
 		(property "Part Number" "LCFE121002A900TG"
-			(at 210.82 -726.34 0)
+			(at 210.82 826.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16353,8 +16348,7 @@
 	)
 	(symbol
 		(lib_id "000MCLib:LCFE121002A900TG")
-		(at 184.15 71.12 0)
-		(mirror x)
+		(at 184.15 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16364,7 +16358,7 @@
 		(dnp no)
 		(uuid "7803191a-2892-4fde-bd76-069aa3663109")
 		(property "Reference" "FL3"
-			(at 187.706 65.786 0)
+			(at 187.706 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16375,7 +16369,7 @@
 			)
 		)
 		(property "Value" "LCFE121002A900TG"
-			(at 175.006 74.168 0)
+			(at 175.006 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16386,7 +16380,7 @@
 			)
 		)
 		(property "Footprint" "000MCLib:LCFE121002A900TG"
-			(at 210.82 -6.02 0)
+			(at 210.82 146.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16398,7 +16392,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/emc_components/littelfuse_emi_filter_lcfe_datasheet.pdf.pdf"
-			(at 210.82 -106.02 0)
+			(at 210.82 246.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16410,7 +16404,7 @@
 			)
 		)
 		(property "Description" "Common Mode Chokes / Filters 90ohms 25% 100A 2 Lines 1210"
-			(at 184.15 69.85 0)
+			(at 184.15 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16421,7 +16415,7 @@
 			)
 		)
 		(property "Manufacturer" "LITTELFUSE"
-			(at 210.82 -606.02 0)
+			(at 210.82 746.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16433,7 +16427,7 @@
 			)
 		)
 		(property "Part Number" "LCFE121002A900TG"
-			(at 210.82 -706.02 0)
+			(at 210.82 846.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16571,6 +16565,84 @@
 			(project "SEBoard"
 				(path "/38605b01-fdd9-41de-8a8b-501279ee3e8a/cdfe43e3-900e-4bcd-bed8-8237c8b358e7"
 					(reference "L7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "000MCLib:TestPoint")
+		(at 227.33 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d301d4b-9442-45a1-b5ab-7a420cd77766")
+		(property "Reference" "TP49"
+			(at 231.648 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Sens_M"
+			(at 227.584 102.616 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.635 0.635)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 227.33 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 227.33 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58267d08-c355-4f8b-bb7e-ba96b7415294")
+		)
+		(instances
+			(project "SEBoard"
+				(path "/38605b01-fdd9-41de-8a8b-501279ee3e8a/cdfe43e3-900e-4bcd-bed8-8237c8b358e7"
+					(reference "TP49")
 					(unit 1)
 				)
 			)
@@ -18561,8 +18633,7 @@
 	)
 	(symbol
 		(lib_id "000MCLib:LCFE121002A900TG")
-		(at 184.15 60.96 0)
-		(mirror x)
+		(at 184.15 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18572,7 +18643,7 @@
 		(dnp no)
 		(uuid "a66fcf96-e4d9-41d8-acb4-13ef1e888c3f")
 		(property "Reference" "FL2"
-			(at 188.214 55.88 0)
+			(at 188.214 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18583,7 +18654,7 @@
 			)
 		)
 		(property "Value" "LCFE121002A900TG"
-			(at 174.244 64.262 0)
+			(at 174.244 56.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18594,7 +18665,7 @@
 			)
 		)
 		(property "Footprint" "000MCLib:LCFE121002A900TG"
-			(at 210.82 -16.18 0)
+			(at 210.82 136.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18606,7 +18677,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/emc_components/littelfuse_emi_filter_lcfe_datasheet.pdf.pdf"
-			(at 210.82 -116.18 0)
+			(at 210.82 236.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18618,7 +18689,7 @@
 			)
 		)
 		(property "Description" "Common Mode Chokes / Filters 90ohms 25% 100A 2 Lines 1210"
-			(at 184.15 59.69 0)
+			(at 184.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18629,7 +18700,7 @@
 			)
 		)
 		(property "Manufacturer" "LITTELFUSE"
-			(at 210.82 -616.18 0)
+			(at 210.82 736.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18641,7 +18712,7 @@
 			)
 		)
 		(property "Part Number" "LCFE121002A900TG"
-			(at 210.82 -716.18 0)
+			(at 210.82 836.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20102,7 +20173,8 @@
 	)
 	(symbol
 		(lib_id "000MCLib:LCFE121002A900TG")
-		(at 184.15 90.17 0)
+		(at 184.15 91.44 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20112,7 +20184,7 @@
 		(dnp no)
 		(uuid "fb006494-016b-4ef6-8096-492a27e80b57")
 		(property "Reference" "FL5"
-			(at 185.674 86.614 0)
+			(at 185.674 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20123,7 +20195,7 @@
 			)
 		)
 		(property "Value" "LCFE121002A900TG"
-			(at 174.244 95.25 0)
+			(at 174.244 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20134,7 +20206,7 @@
 			)
 		)
 		(property "Footprint" "000MCLib:LCFE121002A900TG"
-			(at 210.82 167.31 0)
+			(at 210.82 14.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20146,7 +20218,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/emc_components/littelfuse_emi_filter_lcfe_datasheet.pdf.pdf"
-			(at 210.82 267.31 0)
+			(at 210.82 -85.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20158,7 +20230,7 @@
 			)
 		)
 		(property "Description" "Common Mode Chokes / Filters 90ohms 25% 100A 2 Lines 1210"
-			(at 184.15 91.44 0)
+			(at 184.15 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20169,7 +20241,7 @@
 			)
 		)
 		(property "Manufacturer" "LITTELFUSE"
-			(at 210.82 767.31 0)
+			(at 210.82 -585.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20181,7 +20253,7 @@
 			)
 		)
 		(property "Part Number" "LCFE121002A900TG"
-			(at 210.82 867.31 0)
+			(at 210.82 -685.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
